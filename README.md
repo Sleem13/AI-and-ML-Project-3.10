@@ -1,13 +1,15 @@
-# AI-and-ML-Project-3.10
-# Body Performance Analytics and Intelligent Classification System
+# Body Performance Analytics
 
-**Team**: [Team members and roles]
+Dataset for a course project in *Introduction to AI and Machine Learning*. **This repository holds the data only; the analysis code is not published here.**
 
-**Course**: Introduction to AI and ML
+- **Report:** [Body_Performance_Report.pdf](https://sleem13.github.io/Portfolio/assets/Body_Performance_Report.pdf)
+- **Dashboard:** [interactive results](https://sleem13.github.io/Portfolio/assets/Body_Performance_Dashboard.html)
+- **Data:** `bodyPerformance.csv`, 13,393 records and 12 features
 
-## Purpose
-Reproducible pipeline for Part 1 Data Preparation and EDA, Part 2 Model Training, Part 3 Evaluation.
+## Result
 
-## How to run
-1. Clone repo.
-2. Create virtual env and install dependencies:
+Eleven models were compared on an 80:20 stratified split across four performance classes. The best was XGBoost, with 75.25% accuracy and a 75.17% F1-score.
+
+## Team
+
+Eissam, Hazem, M. Kamal, M. Karem and M. Sleem (leader).
